@@ -1,0 +1,8 @@
+# Entorno virtual
+venv/
+_pycache_/
+*.pyc
+
+# Archivos temporales
+db.sqlite3
+.env

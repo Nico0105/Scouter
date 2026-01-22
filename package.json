@@ -1,0 +1,5 @@
+{
+  "dependencies": {
+    "@remix-run/dev": "^19.2.0"
+  }
+}
